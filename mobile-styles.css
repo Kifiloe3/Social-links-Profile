@@ -36,10 +36,5 @@
 h3,p{
     width: 279px;
 }
-button:hover{
-    background-color: #C4F82A;;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
 
 

@@ -31,9 +31,12 @@
       color: #C4F82A;
       font-weight: bold;
     }
-    button {
-      
-    }
+   button:hover{
+    background-color: #C4F82A;;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
     .jessicas-profile-picture img  {
       display: block;      
     margin-left: auto;   
