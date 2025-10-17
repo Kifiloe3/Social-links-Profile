@@ -1,0 +1,57 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body{
+      
+      background-color: black;
+    }
+    
+     main{
+         margin: 0 auto; 
+      background-color: #1F1F1F;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    } 
+    button {
+      background-color: #333333;
+      color: white;
+    }
+    
+    h1, h3, button {
+       font-family: 'Inter', sans-serif;
+    }
+    h1, p {
+      color: white;
+    }
+
+    h3 {
+      color: #C4F82A;
+      font-weight: bold;
+    }
+    button {
+      
+    }
+    .Jessicas-profile-picture img  {
+      display: block;      
+    margin-left: auto;   
+    margin-right: auto;  
+    border-radius: 50%;
+    height: 88px;
+    width: 88px;
+}
+  h1{
+    margin-bottom: 10px;
+    height: 38px;
+      width: 270px;}
+
+      h1, h3,p,button {
+    text-align: center;
+}
+  button, p, h1 {
+        margin-top: 24px;}
+h1, h3,p,button {
+    text-align: center;
+}
