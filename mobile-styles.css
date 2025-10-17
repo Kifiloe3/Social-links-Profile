@@ -1,15 +1,20 @@
 @media(max-width:768px) {
     body {
         padding: 100px 24px;
+    min-height: 100vh; 
         
         
     }
     main{
      width: 100%;
+      max-width: 320px;
       padding: 24px; 
       text-align: center;
         
       
+    }
+    .desktop-image{
+        display: none;
     }
     .jessicas-profile-picture img,p {
         width: 100%;
